@@ -45,6 +45,19 @@
   var dpr = Math.max(1, window.devicePixelRatio || 1);
   var botColor = COLOR_LIGHT;
   var rafId = null;
+  var contentLeft = 0;
+  var contentRight = 0;
+
+  function updateContentBounds() {
+    var el = document.querySelector('.container[role="main"]') || document.querySelector(".container");
+    if (!el) {
+      contentLeft = contentRight = 0;
+      return;
+    }
+    var r = el.getBoundingClientRect();
+    contentLeft = r.left;
+    contentRight = r.right;
+  }
 
   function readThemeColor() {
     var theme = document.documentElement.getAttribute("data-theme");
@@ -65,17 +78,34 @@
     canvas.style.width = width + "px";
     canvas.style.height = height + "px";
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    updateContentBounds();
+  }
+
+  // Pick an x position outside the main content column when there's enough
+  // margin to do so meaningfully; otherwise fall back to roaming anywhere
+  // (narrow viewports where the content spans nearly the full width).
+  function randomX(size) {
+    var leftMargin = contentLeft;
+    var rightMargin = width - contentRight;
+    var minMargin = size * 2;
+    var sides = [];
+    if (leftMargin > minMargin) sides.push([0, contentLeft - size / 2]);
+    if (rightMargin > minMargin) sides.push([contentRight + size / 2, width]);
+    if (sides.length === 0) return Math.random() * width;
+    var side = sides[Math.floor(Math.random() * sides.length)];
+    return side[0] + Math.random() * (side[1] - side[0]);
   }
 
   function randomBot() {
     var angle = Math.random() * Math.PI * 2;
     var speed = MIN_SPEED + Math.random() * (MAX_SPEED - MIN_SPEED);
+    var size = 26 + Math.random() * 22;
     return {
-      x: Math.random() * width,
+      x: randomX(size),
       y: Math.random() * height,
       vx: Math.cos(angle) * speed,
       vy: Math.sin(angle) * speed,
-      size: 26 + Math.random() * 22,
+      size: size,
       opacity: 0.35 + Math.random() * 0.3,
     };
   }
@@ -125,6 +155,28 @@
 
     bot.x += bot.vx;
     bot.y += bot.vy;
+
+    // Steer clear of the main content column so bots stay visible instead of
+    // vanishing behind text and cards — only when the margins are wide
+    // enough to actually hold a bot (skip on narrow/mobile viewports).
+    var half = bot.size / 2;
+    var leftMargin = contentLeft;
+    var rightMargin = width - contentRight;
+    var minMargin = bot.size * 2;
+    if ((leftMargin > minMargin || rightMargin > minMargin) && bot.x + half > contentLeft && bot.x - half < contentRight) {
+      var distToLeft = bot.x - contentLeft;
+      var distToRight = contentRight - bot.x;
+      if (distToLeft < distToRight && leftMargin > minMargin) {
+        bot.x = contentLeft - half;
+        bot.vx = -Math.abs(bot.vx) || -MIN_SPEED;
+      } else if (rightMargin > minMargin) {
+        bot.x = contentRight + half;
+        bot.vx = Math.abs(bot.vx) || MIN_SPEED;
+      } else {
+        bot.x = contentLeft - half;
+        bot.vx = -Math.abs(bot.vx) || -MIN_SPEED;
+      }
+    }
 
     var margin = bot.size * 1.2;
     if (bot.x < -margin) bot.x = width + margin;
