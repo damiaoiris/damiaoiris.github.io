@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects on algorithmic bias, misinformation, and search/LLM auditing.
+description: Research projects on algorithmic bias, misinformation, and search/LLM auditing, plus outreach work.
 nav: true
 nav_order: 3
-display_categories: [research]
+display_categories: [research, outreach]
 horizontal: false
 ---
 
