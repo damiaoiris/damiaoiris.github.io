@@ -1,0 +1,179 @@
+cv:
+  name: Íris Damião
+  label: PhD Candidate in Computer Science
+  email: irisdamiao@lip.pt
+  location: Lisbon, Portugal
+  summary: >
+    PhD candidate researching bias in search engines and LLMs, and its implications for democratic processes,
+    at the Social Physics and Complexity (SPAC) group, LIP / Instituto Superior Técnico, University of Lisbon.
+
+  sections:
+    Education:
+      - institution: Instituto Superior Técnico, University of Lisbon
+        location: Lisbon, Portugal
+        area: Computer Science (SPAC Group)
+        studyType: PhD Candidate
+        start_date: "2022-09"
+        end_date: "2027-04"
+        courses:
+          - Statistical Learning
+          - Advanced Topics in Cybersecurity
+          - Privacy and Anonymity
+
+      - institution: Champalimaud Foundation, Renart Lab
+        location: Lisbon, Portugal
+        area: Decision-Making Neuroscience
+        studyType: "Master's Thesis (20/20)"
+        start_date: "2019-09"
+        end_date: "2021-01"
+        courses:
+          - Experimental design with human subjects
+          - Stimuli analysis
+          - Statistical analysis, GLMs
+
+      - institution: Faculty of Sciences, University of Lisbon
+        location: Lisbon, Portugal
+        area: Biomedical Engineering and Biophysics
+        studyType: BA and Integrated MS
+        start_date: "2013"
+        end_date: "2021"
+        courses:
+          - Critical and Complex Systems
+          - Dynamical Systems
+          - Biostatistics
+
+    Experience:
+      - company: SPAC (Social Physics and Complexity Lab), LIP / IST Lisbon
+        position: PhD Researcher
+        location: Lisbon, Portugal
+        start_date: "2022-09"
+        summary: >
+          Researching bias in the technological tools used to obtain information. Developed a scalable,
+          privacy-preserving auditing framework of bots to probe search engines and LLMs across user
+          profiles, locations, and contexts, combining web scraping, tracking and privacy, machine
+          learning, and text analysis.
+
+      - company: SPAC (Social Physics and Complexity Lab)
+        position: Research Assistant
+        location: Lisbon, Portugal
+        start_date: "2021-09"
+        end_date: "2022-10"
+        summary: >
+          Collaborated on an ERC-funded project studying the drivers behind disinformation spreading.
+          Contributed to the creation of a large fake-news database and developed scrapers to collect
+          fact-checkers' articles.
+
+      - company: Faculty of Sciences, University of Lisbon
+        position: Teaching Assistant — Physics for Health Sciences Lab
+        location: Lisbon, Portugal
+        start_date: "2019-01"
+        end_date: "2020-07"
+        summary: "Guided 1st-year Health Sciences students through lab practicals; responsible for correcting and evaluating lab reports."
+
+      - company: Faculty of Sciences, University of Lisbon
+        position: Teaching Assistant — Physics for Biologists
+        location: Lisbon, Portugal
+        start_date: "2019-01"
+        end_date: "2020-07"
+        summary: "Taught two 1st-year undergraduate practical classes exploring physical concepts with applications in biology."
+
+      - company: Maastricht Brain Imaging Center, Dept. of Cognitive Neuroscience, Maastricht University
+        position: Research Intern (Full-time)
+        location: Maastricht, Netherlands
+        start_date: "2016-07"
+        end_date: "2016-09"
+        summary: >
+          Assisted in programming stimulus presentation and behavioural data processing in Python.
+          Responsible for preprocessing fMRI data and performing a preliminary general linear model
+          analysis using Brain Voyager.
+
+    Awards:
+      - title: Fulbright Research Scholarship
+        date: "2025"
+        awarder: Fulbright Commission
+        summary: "2025/2026"
+
+      - title: FCT National PhD Scholarship
+        date: "2022"
+        awarder: Fundação para a Ciência e a Tecnologia
+        summary: "2022–2026"
+
+      - title: "3 Minute Thesis Award (3rd place)"
+        date: "2025"
+        awarder: "Science Communication Contest, University of Lisbon"
+
+      - title: Merit Award
+        date: "2014"
+        awarder: Faculty of Sciences, University of Lisbon
+        summary: "2013/2014"
+
+      - title: Merit Award
+        date: "2015"
+        awarder: Faculty of Sciences, University of Lisbon
+        summary: "2014/2015"
+
+    Visiting Positions & Training:
+      - bullet: "**Santa Fe Institute** — Complex Systems Summer School. June–July 2026, Santa Fe, USA"
+      - bullet: "**Vermont Complex Systems Institute, Computational Ethics Lab** — Visitor PhD Researcher. Jan–May 2026, Vermont, USA"
+      - bullet: "**Complexity Science Hub** — Visiting Researcher. April–May 2025, Vienna, Austria"
+      - bullet: "**Northeastern University** — Women in Network Science Collabathon. May 2023 (organized by Alice Schwarze, Brooke Foucault-Welles, Xie He)"
+      - bullet: "**SICSS-Aachen-Graz** — Summer School. July 2022 (hosted by Jana Lasser, David Lazer, Ivan Smirnov)"
+
+    Presentations & Posters:
+      - bullet: "IC2S2 2026, Vermont, USA — \"Who gets the spotlight? Cross-national radical right overrepresentation in European Election news coverage\" (poster)"
+      - bullet: "IC2S2 2025, Norrköping, Sweden — \"Elections in the age of algorithms: assessing political bias in Search Engines and LLMs\""
+      - bullet: "IC2S2 2025, Norrköping, Sweden — \"Do Fake News Spread Faster than Real News? An Analysis of Twitter Across Different Topics\""
+      - bullet: "Conference on Complex Systems (CCS) 2024, Exeter, England — \"Search-engine personalization and filter bubbles: evidence from searches related to an ongoing conflict\""
+      - bullet: "Workshop on the Interpretation, Verification and Modeling of Information, CCS 2024, Exeter, England — \"Auditing Search Engine Bias and Information Quality during the 2024 European Elections\""
+      - bullet: "Conference on Complex Systems (CCS) 2022, Palma de Mallorca, Spain — \"Doing the Research\": Differential Tracking in Disinformation Websites and its Impact on Search Engine Results and Third-Party Content"
+
+    Outreach:
+      - bullet: "Panelist, round table \"Combating Imported and Election-Period Disinformation\", FAMA Project, CIES-Iscte, Lisbon. Nov 2026"
+      - bullet: "WINS — website and logo design"
+      - bullet: "Contextualization and development of an interactive exhibition, \"How to navigate in a world of Disinformation?\""
+      - bullet: "Volunteer work in India — taught English to children in rural and slum areas during a gap year (2017)"
+
+    Skills:
+      - name: Programming
+        keywords:
+          - "Python (pandas, duckdb)"
+          - SQL
+
+      - name: Data Collection
+        keywords:
+          - Web scraping
+          - Selenium
+          - "Bot infrastructure (OpenWPM)"
+          - "Surveys (MTurk)"
+
+      - name: Analysis
+        keywords:
+          - Statistical modelling
+          - NLP
+          - Text embeddings
+
+      - name: Visualisation & Design
+        keywords:
+          - Matplotlib
+          - Illustrator
+          - Canva
+
+    Languages:
+      - name: Portuguese
+        summary: Native
+
+      - name: English
+        summary: Fluent
+
+    References:
+      - name: Joana Gonçalves-Sá
+        reference: "Available upon request."
+
+      - name: Juniper Lovato
+        reference: "Available upon request."
+
+      - name: José M. Reis
+        reference: "Available upon request."
+
+      - name: Alfonso Renart
+        reference: "Available upon request."
