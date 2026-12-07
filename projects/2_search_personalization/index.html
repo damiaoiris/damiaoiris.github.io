@@ -153,9 +153,14 @@ ninja.data = [{
 </script> <script src="/assets/al_search/js/shortcut-key.js"></script> <style>
   body {
     background-image:
-      linear-gradient(var(--global-divider-color) 1px, transparent 1px),
-      linear-gradient(90deg, var(--global-divider-color) 1px, transparent 1px);
+      linear-gradient(rgba(0, 0, 0, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.035) 1px, transparent 1px);
     background-size: 40px 40px;
+  }
+  html[data-theme="dark"] body {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
   }
   #bot-canvas {
     position: fixed;
