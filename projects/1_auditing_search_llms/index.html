@@ -179,4 +179,20 @@ ninja.data = [{
     position: relative;
     z-index: 1;
   }
+  /* Her name on the about page, specifically (:has(.profile) only matches the
+     about layout's post-title, not CV/projects/publications page titles). */
+  .post:has(.profile) .post-title {
+    color: #4a4a4a;
+  }
+  html[data-theme="dark"] .post:has(.profile) .post-title {
+    color: #d5d5d5;
+  }
+  /* Badges (publication type tags, CV date pills) in the bots' purple instead
+     of the theme accent color. */
+  .badge {
+    background-color: #472468 !important;
+  }
+  html[data-theme="dark"] .badge {
+    background-color: #b9a3e3 !important;
+  }
 </style> <canvas id="bot-canvas" aria-hidden="true"></canvas> <script defer src="/assets/js/bot-canvas.js?v=5c38624d28a7e0a313bc478935f5e418"></script> </body> </html>
