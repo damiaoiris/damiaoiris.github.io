@@ -208,6 +208,14 @@
   .more-info {
     text-align: center;
   }
+  /* Capitalize page/section headlines (nav, page titles, project
+     categories, and the about page's "news"/"selected publications"). */
+  .post-title,
+  .category,
+  .nav-link,
+  .post h2 {
+    text-transform: capitalize;
+  }
 </style>
 <canvas id="bot-canvas" aria-hidden="true"></canvas>
 <script defer src="{{ '/assets/js/bot-canvas.js' | relative_url | bust_file_cache }}"></script>
