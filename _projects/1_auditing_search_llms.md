@@ -2,7 +2,7 @@
 layout: page
 title: Auditing Search Engines & LLMs for Political Bias
 description: A scalable, privacy-preserving bot framework to audit algorithmic bias around elections
-img:
+img: assets/img/project-auditing-icon.png
 importance: 1
 category: research
 related_publications: true

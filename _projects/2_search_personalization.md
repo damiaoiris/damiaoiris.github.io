@@ -2,7 +2,7 @@
 layout: page
 title: Search Engine Personalization & Conflict Information
 description: How personalization shapes exposure to information about the Israel–Palestine conflict
-img:
+img: assets/img/project-personalization-icon.png
 importance: 2
 category: research
 related_publications: true

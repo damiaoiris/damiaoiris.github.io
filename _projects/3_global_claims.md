@@ -2,7 +2,7 @@
 layout: page
 title: Global Claims
 description: A multilingual dataset of fact-checked claims with veracity, topic, and salience annotations
-img:
+img: assets/img/project-globalclaims-icon.png
 importance: 3
 category: research
 related_publications: true
