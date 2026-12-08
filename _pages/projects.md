@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Research projects on algorithmic bias, misinformation, and search/LLM auditing, plus outreach work.
 nav: true

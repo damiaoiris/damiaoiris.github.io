@@ -208,12 +208,17 @@
   .more-info {
     text-align: center;
   }
-  /* Capitalize page/section headlines (nav, page titles, project
-     categories, and the about page's "news"/"selected publications"). */
-  .post-title,
+  /* Capitalize project categories and the about page's gem-templated
+     "news"/"selected publications" headers (can't edit their source text).
+     ":has(.profile)" scopes the h2 rule to the about page specifically -
+     a bare ".post h2" also matched project-card titles on the projects
+     listing page, since those cards sit inside the same ".post" wrapper.
+     Page/nav/project titles are NOT included here anymore - capitalize()
+     was title-casing every word ("How To Navigate In A World Of..."); those
+     are now just authored in proper sentence case directly in their
+     front matter instead. */
   .category,
-  .nav-link,
-  .post h2 {
+  .post:has(.profile) h2 {
     text-transform: capitalize;
   }
   /* Keep links/accent pink-magenta in both themes (the gem's dark theme

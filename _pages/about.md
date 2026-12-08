@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: PhD Candidate in Computer Science, Instituto Superior Técnico, University of Lisbon · SPAC Group, LIP
 

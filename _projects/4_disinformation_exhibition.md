@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "How to Navigate in a World of Disinformation?"
+title: "How to navigate in a world of disinformation?"
 description: An interactive exhibition on misinformation, confidence and critical thinking, for adults and teenagers
 img: assets/img/exhibition-panel-cover.jpg
 importance: 1
