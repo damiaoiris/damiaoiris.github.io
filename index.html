@@ -238,19 +238,14 @@ ninja.data = [{
     padding-bottom: 1.5rem;
     border-bottom: 1px solid var(--global-divider-color);
   }
-  /* Project card icon figures: smaller, centered, on a soft tinted tile
-     (scoped to the custom "-icon.png" files, not the exhibition photo). */
+  /* Project card icon figures: centered, sized to the same footprint the
+     tinted tile used to occupy, no background (scoped to the custom
+     "-icon.png" files, not the exhibition photo). */
   .card-img-top[src*="-icon.png"] {
     box-sizing: content-box;
-    width: 150px;
-    max-width: 150px;
+    width: 190px;
+    max-width: 190px;
     margin: 1.5rem auto 0;
-    padding: 1.25rem;
     display: block;
-    background-color: #f1eefb;
-    border-radius: 12px;
-  }
-  html[data-theme="dark"] .card-img-top[src*="-icon.png"] {
-    background-color: #2a2438;
   }
 </style> <canvas id="bot-canvas" aria-hidden="true"></canvas> <script defer src="/assets/js/bot-canvas.js?v=5c38624d28a7e0a313bc478935f5e418"></script> </body> </html>
