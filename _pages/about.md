@@ -27,4 +27,4 @@ I am a Computer Science PhD candidate at [Instituto Superior Técnico](https://t
 
 I developed a scalable, privacy-preserving auditing framework — an "army" of bots — to systematically probe search engines and LLMs across user profiles, locations, and contexts. My work combines web scraping, tracking and privacy, machine learning, and text analysis, informed by a background in experimental decision-making and human behaviour.
 
-I am currently a Fulbright Research Scholar, and have been a visiting researcher at the [Computational Ethics Lab](https://compethicslab.org/) at the Vermont Complex Systems Institute and at the [Complexity Science Hub](https://www.csh.ac.at/), Vienna.
+I am a Fulbright Research Scholar, and have been a visiting researcher at the [Computational Ethics Lab](https://compethicslab.org/) at the Vermont Complex Systems Institute and at the [Complexity Science Hub](https://www.csh.ac.at/), Vienna.
