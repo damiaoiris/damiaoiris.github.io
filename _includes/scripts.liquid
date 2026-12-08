@@ -216,6 +216,15 @@
   .post h2 {
     text-transform: capitalize;
   }
+  /* In-text links (and the active nav indicator) in the same blue as the
+     badges, instead of the theme's magenta/cyan accent. */
+  a,
+  table.table a,
+  a:hover,
+  table.table a:hover,
+  .navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+    color: #96b8ff;
+  }
 </style>
 <canvas id="bot-canvas" aria-hidden="true"></canvas>
 <script defer src="{{ '/assets/js/bot-canvas.js' | relative_url | bust_file_cache }}"></script>
