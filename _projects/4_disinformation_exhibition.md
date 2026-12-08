@@ -2,7 +2,7 @@
 layout: page
 title: "How to Navigate in a World of Disinformation?"
 description: An interactive exhibition on misinformation and critical thinking, for ages 12-18
-img: assets/img/exhibition-true-or-false.jpg
+img: assets/img/exhibition-panel-cover.jpg
 importance: 1
 category: outreach
 ---
