@@ -220,13 +220,14 @@ ninja.data = [{
     padding-bottom: 1.5rem;
     border-bottom: 1px solid var(--global-divider-color);
   }
-  /* Project card icon figures: centered, sized to the same footprint the
-     tinted tile used to occupy, no background (scoped to the custom
-     "-icon.png" files, not the exhibition photo). */
+  /* Project card icon figures: centered, same height regardless of each
+     source image's own aspect ratio (width varies naturally), no background
+     (scoped to the custom "-icon.png" files, not the exhibition photo). */
   .card-img-top[src*="-icon.png"] {
     box-sizing: content-box;
-    width: 190px;
-    max-width: 190px;
+    height: 160px;
+    width: auto;
+    max-width: 100%;
     margin: 1.5rem auto 0;
     display: block;
   }
